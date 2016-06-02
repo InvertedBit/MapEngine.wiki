@@ -1,0 +1,1 @@
+Here i will document the possibilities for a textual representation of a 2D map and its contents.
