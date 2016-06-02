@@ -4,3 +4,4 @@ This wiki will be extended as the development continues.
 
 Important pages:
 
+[[Map savefile format]]
