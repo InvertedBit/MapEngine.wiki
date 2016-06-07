@@ -1,6 +1,4 @@
-# Shell commands
-
-## Engine management
+# Engine management
 
 |Command|Description|
 |-------|-----------|
@@ -8,7 +6,7 @@
 |engine.reload|Reload the engine from scratch|
 |engine.pause|Pause the engine|
 
-## Config management
+# Config management
 
 |Command|Description|
 |-------|-----------|
@@ -18,7 +16,7 @@
 |config.save <name>|Saves the current config options to specified file (<name>.conf)|
 |config.clear|Clears all loaded config options|
 
-## Map management
+# Map management
 
 |Command|Description|
 |-------|-----------|
